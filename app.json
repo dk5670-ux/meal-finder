@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Meal Finder",
+    "slug": "meal-finder",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light"
+  }
+}
